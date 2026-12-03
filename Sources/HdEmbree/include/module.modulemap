@@ -1,0 +1,4 @@
+module HdEmbree {
+  umbrella header "HdEmbree/HdEmbree.h"
+  export *
+}
